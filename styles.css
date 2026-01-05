@@ -1,0 +1,50 @@
+.home-container{
+    background-color: #4f46e5;
+    font-family: "Roboto";
+    color: #ffffff;
+    text-align: center;
+    padding: 14px;
+}
+.name{
+    font-weight: bold;
+    font-size: 24px;
+}
+.role{
+    font-size: 18px;
+}
+.about-me-container{
+    background-color: #ffffff;
+    font-family: "Roboto";
+    color: #323f4b;
+    margin: 14px;
+    padding: 14px;
+}
+.main-heading{
+    color: black;
+    font-weight: bold;
+    font-size: 20px;
+}
+.description{
+    font-size: 16px;
+}
+.skills-container{
+    background-color: #ffffff;
+    font-family: "Roboto";
+    color: #323f4b;
+    margin: 14px;
+    padding: 14px;
+}
+.projects-container{
+    background-color: #ffffff;
+    font-family: "Roboto";
+    color: #323f4b;
+    margin: 14px;
+    padding: 14px;
+}
+.contact-details-container{
+    background-color: #ffffff;
+    font-family: "Roboto";
+    color: #323f4b;
+    margin: 14px;
+    padding: 14px;
+}
